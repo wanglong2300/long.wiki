@@ -1,0 +1,1 @@
+[初识 GitHub](http://stormzhang.com/github/2016/05/25/learn-github-from-zero1/)-from-zero1/
